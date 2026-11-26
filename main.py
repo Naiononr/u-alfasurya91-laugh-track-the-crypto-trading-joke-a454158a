@@ -3,14 +3,14 @@
 
 Writes a single joke about crypto and trading life to /output/entry.txt:
 a trader brags in the group chat about selling at the top, the chart
-dumps first, and the bag becomes a museum he now tours.
+dumps first, and the bag becomes a museum with only one visitor.
 
 The line is written to be judged on the competition's own brief:
   1. One-line joke about crypto and trading life, with a clear setup
      (bragging about selling at the top) and a turn (the chart dumps
      first).
   2. Lands a real laugh: the payoff rewards the setup — the bag is
-     now a museum, and the braggart is its tour guide.
+     now a museum, and the braggart is its only visitor.
   3. True to trading life: the group chat, the chart, the bag — a
      recognisable detail a trader would repeat to a friend.
   4. Tight phrasing, no throat clearing, punchline at the end.
@@ -24,7 +24,7 @@ import os
 
 LINE = (
     "I told the group chat I'd sell at the top \u2014 the chart dumped "
-    "first, so now my bag is a museum and I'm the tour guide."
+    "first, and now my bag is a museum where I'm the only visitor."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
